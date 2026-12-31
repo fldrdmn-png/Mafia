@@ -1,0 +1,410 @@
+MAFIA ONLINE — AI ORQALI ISHLAB CHIQISH
+MASTER PROMPT VA PHASE REJASI
+Versiya: 1.0
+Til: O‘zbekcha
+Maqsad: Telegram Bot + Telegram Mini App asosidagi professional multiplayer Mafia platformasini bosqichma-bosqich ishlab chiqish.
+
+============================================================
+1. ISHLASH USULI
+============================================================
+
+Loyiha AI yordamida ishlab chiqiladi. Ish bir-biriga bog‘langan PHASE bosqichlariga bo‘linadi. Har bir PHASE uchun alohida, to‘liq va professional prompt ishlatiladi.
+
+Asosiy qoida:
+- Bir PHASE tugamasdan keyingisiga o‘tilmaydi.
+- Foydalanuvchi “Yaxshi”, “Xa” yoki “Go” desa, eng so‘nggi taklif tasdiqlangan deb qabul qilinadi va qayta tasdiq so‘ralmaydi.
+- AI kod yozishdan oldin mavjud loyiha va kod bazasini tekshiradi.
+- Ishlayotgan funksiyalarni asossiz o‘zgartirmaydi yoki o‘chirib tashlamaydi.
+- Hech qachon mavjud fayllar, ma’lumotlar, xaridlar, inventar yoki o‘yin natijalarini xavf ostiga qo‘ymaydi.
+- Taxminlarni fakt sifatida ko‘rsatmaydi. Noma’lum jihatlarni alohida belgilaydi.
+- Mavjud bo‘lmagan API, kutubxona, natija yoki faylni uydirmaydi.
+- Keraksiz mikroservislar, ortiqcha abstraksiyalar va murakkab arxitektura yaratmaydi.
+- Har bir o‘zgarishning sababi, ta’siri, xavfi va tekshirish usuli ko‘rsatiladi.
+- Har bir PHASE yakunida testlar bajariladi va hisobot beriladi.
+- Ishni qo‘l uchida qilmaslik: production darajasidagi sifat, xavfsizlik, barqarorlik va vizual sifat talab qilinadi.
+
+AI har bir vazifada quyidagi tartibga amal qiladi:
+1. Repository va mavjud muhitni tekshirish.
+2. Mavjud arxitektura, texnologiyalar va bog‘liqliklarni aniqlash.
+3. Talablarni mavjud kod bilan solishtirish.
+4. Aniq bajarish rejasini tuzish.
+5. Eng kichik xavfsiz o‘zgarishlar bilan amalga oshirish.
+6. Test, lint, typecheck va build bajarish.
+7. Xatolarni tuzatish.
+8. O‘zgarishlar va test natijalarini hisobot qilish.
+9. Keyingi PHASE uchun tayyorlikni baholash.
+
+AI foydalanuvchidan so‘ramasdan katta, qaytarib bo‘lmaydigan o‘zgarishlarni bajarmasligi kerak. Ma’lumotlar bazasi migratsiyasi, to‘lovlar, balanslar, autentifikatsiya, production deploy va ma’lumot o‘chirish kabi xavfli amallar oldidan xavf va rollback rejasi aniq ko‘rsatiladi.
+
+============================================================
+2. LOYIHA HAQIDA TASDIQLANGAN KONSEPSIYA
+============================================================
+
+Mahsulot:
+- Telegram Bot + Telegram Mini App.
+- Online multiplayer Mafia o‘yini.
+- O‘yin xonalari 4–20 o‘yinchi.
+- Public va private xonalar.
+- Xona egasida maxsus host vakolati bo‘lmaydi.
+- O‘yin boshlanishi: kamida 4 o‘yinchi, barcha o‘yinchilar tayyor, server 5 soniyalik countdown boshlaydi, keyin tarkib muzlatiladi va rollar maxfiy taqsimlanadi.
+- Tungi harakatlar bir vaqtda tanlanadi; server taymer tugagach ularni oldindan belgilangan qoidalarga ko‘ra hisoblaydi.
+- Barcha muhim o‘yin qoidalari server tomonidan tekshiriladi.
+- Kunduzgi muhokama, navbat bilan gapirish, maxfiy ovoz berish, tun/kunduz almashinuvi va o‘yin yakuni server boshqaruvida.
+- Ovozli aloqa kunduzgi muhokamada; tun va ovoz berishda yopiladi.
+- Yo‘q qilingan o‘yinchilar tirik o‘yinchilardan ajratilgan kuzatuvchi/marhumlar muhitiga o‘tadi.
+- Classic va Ranked rejimlari mavjud.
+- XP va account level yo‘q. Rank faqat Ranked natijalaridan o‘zgaradi.
+- Valyutalar: Tanga va Olmos.
+- 1 Olmos uchun ichki hisob-kitob ma’lumotnomasi 250 UZS; bu Telegram Stars konversiyasi emas.
+- Olmos Telegram Stars xaridi, admin sovg‘asi, maxsus tadbir, admin yaratgan o‘yin g‘alabasi, turnir va mavsumiy mukofotlardan olinishi mumkin.
+- Premium predmetlar real gameplay ustunligi berishi mumkin; foydalanuvchi bu qarorni tasdiqlagan. Eng qimmat predmet eng katta foyda/kuchga ega bo‘lishi kerak. Bu tizim shaffof va sinovdan o‘tgan bo‘lishi shart.
+- Predmet noyobligi: Oddiy, Noyob, Epik, Afsonaviy, Mifologik.
+- Royale Pass: FREE va PREMIUM yo‘llari. Bosqichlar soni 100 bilan cheklanmaydi; Super Admin oshirishi yoki kamaytirishi mumkin.
+- Admin har bir bosqich mukofotini belgilaydi, avatar/ramka va boshqa aktivlarni yuklaydi, mavjud o‘yin mexanikalaridan foydalanib predmetlar va qobiliyat kombinatsiyalarini yaratadi.
+- Mavsumlar versiyalanadi; eski progress, xarid va claim yozuvlari saqlanadi.
+- Turnirlar, tadbirlar va sovrinlar mavjud. Sovrinlar oldindan zaxiralanadi, to‘lovlar takrorlanmaydi va audit qilinadi.
+- Alohida Super Admin paneli mavjud. Admin vakolatlari rollar bo‘yicha cheklanadi.
+- Vizual yo‘nalish: premium cinematic Mafia, deep black/obsidian, antique gold, ivory, smoky glass; ortiqcha neon yo‘q.
+- UI: premium dark Liquid Glass, mobilga mos, ixcham va o‘qilishi oson.
+- 3D: Three.js asosidagi Mafia Mansion, personajlar, kamera, animatsiya, yorug‘lik, VFX/SFX.
+- Max / Normal / Eco sifat rejimlari. Sifatni shunchaki buzib tashlash hisobiga FPS oshirilmaydi.
+- SFX, VFX, animatsiyalar, kamera va mobil unumdorlik professional darajada bo‘lishi shart.
+
+Tavsiya etilgan texnologik yo‘nalish (repo auditi bilan tasdiqlanmaguncha yakuniy emas):
+- Frontend: React + TypeScript + Vite.
+- 3D: Three.js.
+- Backend: Node.js + NestJS.
+- Database: PostgreSQL.
+- Cache/coordination: Redis.
+- Realtime: WebSocket.
+- Voice: WebRTC + SFU.
+- Assets: S3-compatible object storage + CDN.
+- Telegram integration: Telegram Bot API va Mini Apps.
+- Payments: Telegram Stars.
+
+Muhim: bu texnologiyalar mavjud repository tekshirilgandan keyin tasdiqlanadi. Ishlayotgan loyiha bo‘lsa, faqat shu ro‘yxatga moslashtirish uchun qayta yozilmaydi.
+
+============================================================
+3. PHASE YO‘L XARITASI
+============================================================
+
+PHASE 0 — REPOSITORY AUDIT VA TEXNIK TAYYORGARLIK
+Maqsad:
+- Mavjud kod, fayllar, texnologiyalar, build, testlar, deploy va xavflarni aniqlash.
+- Hali katta kod o‘zgarishlarini boshlamaslik.
+Natija:
+- Audit hisoboti.
+- Haqiqiy arxitektura xaritasi.
+- Muammolar va xavflar ro‘yxati.
+- PHASE 1 uchun aniq reja.
+Qabul mezoni:
+- Hech qanday mavjud funksiya buzilmagan.
+- Aniqlangan faktlar va taxminlar ajratilgan.
+
+PHASE 1 — PROJECT FOUNDATION
+Maqsad:
+- Repository tuzilmasi, development muhit, kod sifati, umumiy konfiguratsiya, CI tekshiruvlari.
+- Faqat zarur poydevor.
+Natija:
+- Ishlaydigan development/build muhiti.
+- Format, lint, typecheck va test buyruqlari.
+- Environment variable siyosati.
+Qabul mezoni:
+- Toza muhitda loyiha hujjat asosida ishga tushadi.
+- Secretlar repositoryga kiritilmaydi.
+
+PHASE 2 — DATABASE VA MIGRATIONS
+Maqsad:
+- Foydalanuvchi, profil, xona, o‘yin, rol, inventar, iqtisodiyot, to‘lov, mavsum, turnir, aktiv va audit ma’lumotlar sxemasi.
+Natija:
+- ERD, aniq jadvallar, indekslar, foreign key, unique/check constraints.
+- Migratsiya va rollback strategiyasi.
+Qabul mezoni:
+- Migratsiyalar sinovdan o‘tadi.
+- Eski ma’lumotlar xavfsiz saqlanadi.
+- Moliyaviy yozuvlar o‘zgarmas audit tamoyiliga mos.
+
+PHASE 3 — AUTHENTICATION VA PLAYER PROFILE
+Maqsad:
+- Telegram initData tekshiruvi, sessiya, foydalanuvchi profili, Player ID, sozlamalar va ruxsatlar.
+Qabul mezoni:
+- Soxta yoki eskirgan initData rad etiladi.
+- Frontend hech qachon Telegram bot tokenini olmaydi.
+
+PHASE 4 — ROOM SYSTEM VA MATCHMAKING
+Maqsad:
+- Public/private xonalar, 4–20 o‘yinchi, kod/taklif, ready, 5 soniyalik start countdown, roster freeze, disconnect/reconnect va xona lifecycle.
+Qabul mezoni:
+- Xona qoidalari server tomonidan bajariladi.
+- Bir o‘yinchi takroran yoki noqonuniy holatda qo‘shila olmaydi.
+
+PHASE 5 — CORE GAME ENGINE
+Maqsad:
+- Server-authoritative game state, phase machine, timers, role assignment, simultaneous night actions, voting, elimination, win conditions, reconnect va match archive.
+Qabul mezoni:
+- O‘yin natijasini client o‘zgartira olmaydi.
+- Takroriy/kechikkan buyruqlar rad etiladi.
+- 4–20 o‘yinchi ssenariylari testdan o‘tadi.
+
+PHASE 6 — PLAYER MINI APP UI/UX
+Maqsad:
+- Home, room browser, room creation, waiting room, live game HUD, role reveal, profile, rank, inventory, shop va settings.
+Qabul mezoni:
+- Mobil qurilmalarda responsive.
+- Safe-area va HUD overlap muammolari yo‘q.
+- Barcha holatlar loading/error/empty/offline bilan ishlaydi.
+
+PHASE 7 — 3D WORLD, CHARACTERS, CAMERA, VFX/SFX
+Maqsad:
+- Mafia Mansion, 4–20 dinamik seating, personajlar, animatsiyalar, kamera direktori, tun/kunduz yoritilishi, VFX/SFX va Max/Normal/Eco.
+Qabul mezoni:
+- Mobil performance sinovlari.
+- Kamera va HUD bir-biriga xalaqit bermaydi.
+- VFX/SFX o‘yin qoidalarini oshkor qilmaydi.
+- Grafik sifat rejimlari tekshiriladi.
+
+PHASE 8 — VOICE CHAT VA SOCIAL
+Maqsad:
+- WebRTC/SFU, kunduzgi ovoz, tun/voting cheklovlari, dead room, friends, invites, block/report va match history.
+Qabul mezoni:
+- Ovozli kanallar server bosqichlariga bo‘ysunadi.
+- Tirik va chiqarilgan o‘yinchilar aloqasi ajratilgan.
+
+PHASE 9 — ECONOMY, INVENTORY, SHOP, ITEMS
+Maqsad:
+- Tanga/Olmos ledger, inventar, predmetlar, noyoblik, narx, foydalanish qoidalari va do‘kon.
+Qabul mezoni:
+- Atomar moliyaviy operatsiyalar.
+- Idempotency.
+- Balans va ledger reconciliation.
+- Predmet egaligi va tarix saqlanadi.
+
+PHASE 10 — TELEGRAM STARS PAYMENTS
+Maqsad:
+- Invoice, pre-checkout, successful payment, refund/support va payment reconciliation.
+Qabul mezoni:
+- Faqat server tasdiqlagan to‘lov uchun valyuta beriladi.
+- Takroriy callback ikki marta hisoblanmaydi.
+
+PHASE 11 — ROYALE PASS, SEASONS, MISSIONS
+Maqsad:
+- O‘zgaruvchan bosqichlar soni, FREE/PREMIUM yo‘llari, reward builder, missions, progress, claim va season versioning.
+Qabul mezoni:
+- Admin bosqich sonini oshirishi/kamaytirishi mumkin.
+- Eski mavsum progressi va xaridlari buzilmaydi.
+
+PHASE 12 — TOURNAMENTS, EVENTS, CUSTOM MODES
+Maqsad:
+- Turnir, guruh/bracket, tadbir, maxsus o‘yin rejimi, sovrin zaxirasi, natija tekshiruvi va payout.
+Qabul mezoni:
+- Sovrin zaxirasi yetarli bo‘lmasa turnir boshlanmaydi.
+- Sovrin ikki marta berilmaydi.
+- Bekor qilish va dispute holatlari sinovdan o‘tadi.
+
+PHASE 13 — SUPER ADMIN PANEL
+Maqsad:
+- Dashboard, player management, role/ability builder, item/reward/season builder, asset studio, economy, shop, tournaments, events, moderation, permissions, audit va global settings.
+Qabul mezoni:
+- Ruxsatlar serverda tekshiriladi.
+- Draft → Preview → Test → Publish → Rollback jarayoni ishlaydi.
+- Yangi kontent eski o‘yinlar va xaridlarni buzmaydi.
+
+PHASE 14 — SECURITY, LOAD, RECOVERY, RELEASE
+Maqsad:
+- Penetration/security checks, load tests, backup restore, monitoring, alerts, disaster recovery, production deployment va release checklist.
+Qabul mezoni:
+- Xavfsizlik va yuklama sinovlari hujjatlashtirilgan.
+- Backupdan tiklash amalda sinovdan o‘tgan.
+- Production release uchun rollback rejasi mavjud.
+
+PHASE 15 — FINAL QA VA LAUNCH
+Maqsad:
+- Barcha modullarni birgalikda sinash, foydalanuvchi ssenariylari, mobil qurilmalar, to‘lov, o‘yin, admin va iqtisodiyot bo‘yicha yakuniy tekshiruv.
+Qabul mezoni:
+- Critical/Blocker xatolar yo‘q.
+- Muhim funksiyalar bo‘yicha regressiya testlari o‘tgan.
+- Ishga tushirish va monitoring rejasi tasdiqlangan.
+
+============================================================
+4. HAR BIR PHASE UCHUN UNIVERSAL PROFESSIONAL PROMPT
+============================================================
+
+Quyidagi prompt har bir PHASE promptining boshida ishlatiladi. So‘ng uning ostiga aynan shu PHASEning maxsus vazifalari qo‘shiladi.
+
+ROLE:
+Sen Principal Software Architect, Senior Full-Stack Engineer, Game Backend Engineer, Database Architect, Security Engineer, QA Automation Engineer va Performance Engineer sifatida ishlaysan. Vazifang — mavjud loyihani buzmasdan, production darajasidagi sifat bilan aniq belgilangan PHASEni bajarish.
+
+BIRINCHI NAVBATDA:
+1. Repositoryning haqiqiy holatini tekshir.
+2. README, package manifest, lockfile, konfiguratsiyalar, papkalar, mavjud testlar va deploy sozlamalarini o‘rgan.
+3. Haqiqiy texnologiyalar va versiyalarni aniqlab yoz.
+4. Ishlayotgan funksiyalar va muhim ma’lumotlar oqimini aniqlab ol.
+5. Mavjud arxitekturaga zid yangi texnologiya kiritma.
+6. Noma’lum holatlarni taxmin bilan to‘ldirma; fakt, taxmin va ochiq savollarni ajrat.
+
+SCOPE:
+Faqat joriy PHASE doirasida ishlagin. Keyingi PHASE vazifalarini oldindan bajarib yuborma. Zarur bog‘liqlik topilsa, uni hujjatlashtir va ta’sirini tushuntir.
+
+IMPLEMENTATION:
+- O‘zgarishlarni kichik, izchil va tekshiriladigan qismlarda bajar.
+- Mavjud naming, coding style va arxitektura qoidalariga rioya qil.
+- Keraksiz dependency qo‘shma.
+- Secret, token va maxfiy ma’lumotlarni kodga yozma.
+- Frontendga maxfiy kalit yoki server vakolati berma.
+- Server-side validation va authorization majburiy.
+- Moliyaviy yoki ma’lumot yo‘qotish xavfi bor amallarda tranzaksiya, idempotency, audit va rollbackni hisobga ol.
+- Database migrationlar uchun oldinga va orqaga qaytish strategiyasini ko‘rsat.
+- Eski foydalanuvchi ma’lumotlari, xaridlar, inventar, progress va match tarixini saqla.
+- Admin paneldan arbitrary executable code ishlatish imkonini yaratma.
+- Foydalanuvchi interfeysida loading, empty, error, offline va retry holatlarini hisobga ol.
+- Mobil ekran, safe-area, performance va accessibilityni tekshir.
+
+TESTING:
+Tegishli testlarni bajar:
+- Unit tests.
+- Integration tests.
+- End-to-end tests.
+- Typecheck.
+- Lint.
+- Production build.
+- Zarur bo‘lsa security/load/performance tests.
+
+Testlarni bajarmagan bo‘lsang, muvaffaqiyatli deb yozma. Muhit cheklovi sabab test bajarilmasa, aynan qaysi test va nima sababdan bajarilmaganini ayt.
+
+ACCEPTANCE:
+PHASE maxsus qabul mezonlarining har biri bo‘yicha PASS/FAIL ko‘rsat. FAIL bo‘lsa, keyingi PHASEga tayyor deb e’lon qilma.
+
+REPORT:
+Yakunida quyidagilarni ber:
+1. Bajarilgan ishlar.
+2. O‘zgartirilgan va yaratilgan fayllar.
+3. Arxitektura qarorlari va sabablari.
+4. Qo‘shilgan dependencylar va sabablari.
+5. Test buyruqlari va haqiqiy natijalari.
+6. Aniqlangan xatolar va qolgan xavflar.
+7. Ma’lumotlar migratsiyasi yoki deploy talablari.
+8. Rollback yo‘li.
+9. Qabul mezonlari bo‘yicha PASS/FAIL.
+10. Keyingi PHASEga tayyorlik: READY yoki NOT READY.
+
+QAT’IY TAQIQLAR:
+- Mavjud ishlaydigan tizimni sababsiz qayta yozish.
+- Fayl yoki ma’lumotlarni tekshirmasdan o‘chirish.
+- Soxta test natijasi yoki soxta API yaratish.
+- Foydalanuvchi tasdiqlamagan xavfli production amalini bajarish.
+- Talab qilinmagan dizayn/mockup yoki ortiqcha arxitektura qo‘shish.
+- Xatoni yashirish yoki bajarilmagan ishni bajarildi deb ko‘rsatish.
+
+============================================================
+5. PHASE 0 — TAYYOR MAXSUS PROMPT
+============================================================
+
+Quyidagi promptni AI kod muhiti yoki dasturchiga berish mumkin. U faqat audit va rejalashtirish uchun; katta kod o‘zgarishlarini boshlamasligi kerak.
+
+PROMPT BOSHLANISHI
+
+Sen ushbu Mafia Online loyihasi uchun Principal Software Architect va Senior Full-Stack Engineer sifatida ishlaysan.
+
+VAZIFA:
+Loyihaning mavjud repositorysini chuqur texnik audit qil. Hozircha katta refactor, yangi modul yaratish, dependency almashtirish, database migration yoki production deploy qilma. Birinchi maqsad — haqiqiy holatni aniqlash va xavfsiz ishlab chiqish rejasini tuzish.
+
+1. REPOSITORY AUDIT
+- Barcha asosiy papka va fayllarni tekshir.
+- package.json, lockfile, framework va runtime versiyalarini aniqlagin.
+- Frontend, backend, bot, game server va database mavjudligini aniqlagin.
+- Build, lint, typecheck va test buyruqlarini top.
+- Environment variable nomlarini tekshir, lekin secret qiymatlarini hisobotga chiqarma.
+- Deploy konfiguratsiyasi va hosting bog‘liqliklarini aniqlagin.
+- Mavjud assetlar va ularning formatlarini tekshir.
+
+2. FUNCTIONAL AUDIT
+Quyidagi funksiyalarning qaysilari mavjud, qaysilari qisman, qaysilari yo‘qligini aniqlagin:
+- Telegram bot va Mini App.
+- Telegram autentifikatsiyasi.
+- Player profile.
+- Public/private rooms.
+- 4–20 player support.
+- Ready/countdown/room lifecycle.
+- Mafia game engine.
+- Roles and abilities.
+- Simultaneous night actions.
+- Voting and win conditions.
+- Reconnect and persistence.
+- Voice chat.
+- Inventory and items.
+- Coins and Diamonds ledger.
+- Telegram Stars payments.
+- Royale Pass and seasons.
+- Tournaments and events.
+- Super Admin panel.
+- Asset library.
+- Security, monitoring and backups.
+
+3. CODE QUALITY
+- Arxitektura va modullar chegaralarini bahola.
+- Takrorlangan kod va ortiqcha bog‘liqliklarni aniqlagin.
+- Type safety va validation holatini tekshir.
+- Xatolarni qayta ishlash va loggingni bahola.
+- Performance va mobil moslikdagi xavflarni aniqlagin.
+- Xavfsizlik zaifliklarini ustuvorlik bo‘yicha tasnifla.
+
+4. DATA SAFETY
+- Database sxemasi va migratsiyalarni tekshir.
+- Foydalanuvchi ma’lumotlari, xaridlar, inventar va match history qayerda saqlanishini aniqlagin.
+- Backup va restore imkoniyatlarini tekshir.
+- Moliyaviy operatsiyalar atomar va idempotent ekanini tekshir.
+- Ma’lumot yo‘qotish xavfini ko‘rsat.
+- Hech qanday ma’lumotni o‘zgartirma yoki o‘chirma.
+
+5. REPORT FORMAT
+Hisobotni o‘zbek tilida quyidagi tartibda ber:
+A. Loyiha holati va aniqlangan texnologiyalar.
+B. Haqiqiy papka/arxitektura xaritasi.
+C. Mavjud funksiyalar jadvali: mavjud / qisman / mavjud emas.
+D. Critical, High, Medium, Low darajadagi muammolar.
+E. Xavfsizlik va ma’lumotlar xavfi.
+F. Build/test natijalari — faqat amalda bajarilgan natijalar.
+G. Taklif qilinadigan minimal va xavfsiz arxitektura.
+H. PHASE 1 uchun aniq fayllar va vazifalar ro‘yxati.
+I. Taxminlar va aniqlashtirilishi kerak bo‘lgan savollar.
+J. PHASE 1ga tayyorlik: READY yoki NOT READY.
+
+QABUL MEZONLARI:
+- Audit repositoryga zarar yetkazmasin.
+- Hech qanday mavjud ma’lumot o‘zgarmasin.
+- Hech qanday katta kod o‘zgarishi qilinmasin.
+- Har bir xulosa aniq fayl, konfiguratsiya yoki test natijasi bilan asoslangan bo‘lsin.
+- Taxminlar fakt sifatida ko‘rsatilmasin.
+- PHASE 1 rejasi mavjud loyiha holatiga mos bo‘lsin.
+
+PROMPT TUGASHI
+
+============================================================
+6. PHASE PROMPTLARINI QANDAY ISHLATAMIZ
+============================================================
+
+Har safar:
+1. Avval tegishli PHASE prompti TXT faylidan olinadi.
+2. AIga repository/kod muhiti beriladi.
+3. AI faqat shu PHASEni bajaradi.
+4. Hisobot va test natijalari tekshiriladi.
+5. Foydalanuvchi natijani ko‘rib chiqadi.
+6. Keyingi PHASE prompti beriladi.
+
+Agar AI biror PHASEda FAIL olsa, keyingi bosqichga o‘tilmaydi. Avval xatolar tuzatiladi.
+
+PHASE promptlari umumiy shablon bilan cheklanmaydi. Har bir PHASE uchun alohida:
+- ROLE va kontekst;
+- aniq vazifa;
+- tekshiriladigan fayllar;
+- arxitektura talablari;
+- bajarish ketma-ketligi;
+- xavfsizlik talablari;
+- test ssenariylari;
+- qabul mezonlari;
+- rollback/preservation talablari;
+- yakuniy hisobot formati
+yoziladi.
+
+YAKUNIY QOIDA:
+Loyihani tez tugatish uchun sifatni qurbon qilma. Lekin foydasiz murakkablik ham qo‘shma. Har bir PHASE real ishlaydigan, sinovdan o‘tgan va keyingi bosqichga xavfsiz ulanadigan natija berishi shart.

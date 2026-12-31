@@ -1,0 +1,6 @@
+{
+  "name": "Mafia Online",
+  "description": "Telegram Mini App asosidagi 3D multiplayer Mafia platformasi — real vaqtdagi o'yin xonalari, 3D Mafia Mansion, iqtisodiyot, Royale Pass, turnirlar va Super Admin paneli.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

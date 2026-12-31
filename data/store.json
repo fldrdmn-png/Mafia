@@ -1,0 +1,441 @@
+{
+  "users": {
+    "usr_2558385af10f": {
+      "id": "usr_2558385af10f",
+      "playerId": "MAF-100073",
+      "telegramId": null,
+      "authProvider": "GUEST",
+      "displayName": "SmokeTest",
+      "username": "guest_3282c",
+      "avatarKey": "default",
+      "frameKey": "obsidian",
+      "qualityPreference": "NORMAL",
+      "soundMuted": false,
+      "coins": 1200,
+      "diamonds": 60,
+      "rankedRating": 1000,
+      "rankedWins": 0,
+      "rankedLosses": 0,
+      "classicWins": 0,
+      "classicLosses": 0,
+      "matchesPlayed": 0,
+      "royalePassPremium": false,
+      "royalePassPoints": 140,
+      "claimedPassRewards": [],
+      "inventory": [
+        {
+          "itemId": "item_bronze_shield",
+          "acquiredAt": "2026-12-31T12:04:03.441Z",
+          "source": "STARTER",
+          "equipped": true,
+          "usesRemaining": null
+        }
+      ],
+      "equippedRelicId": "item_bronze_shield",
+      "banned": false,
+      "blockedPlayerIds": [],
+      "friends": [],
+      "createdAt": "2026-12-31T12:04:03.442Z"
+    }
+  },
+  "items": [
+    {
+      "id": "item_bronze_shield",
+      "name": "Bronza Qalqon",
+      "description": "Tungi dastlabki hujumni yumshatishga mo‘ljallangan klassik himoya buyumi.",
+      "category": "RELIC",
+      "rarity": "Oddiy",
+      "currency": "coins",
+      "price": 600,
+      "powerRating": 18,
+      "mechanic": "NIGHT_SHIELD",
+      "mechanicSummary": "Bir o‘yinda 1 marta tungi hujumni to‘sish ehtimoli (40%).",
+      "active": true,
+      "version": 1
+    },
+    {
+      "id": "item_silver_mask",
+      "name": "Kumush Niqob",
+      "description": "Kunduzgi yig‘ilishda shaxsingizni yashiruvchi nozik bezakli niqob.",
+      "category": "RELIC",
+      "rarity": "Noyob",
+      "currency": "coins",
+      "price": 1500,
+      "powerRating": 38,
+      "mechanic": "INVESTIGATION_IMMUNITY",
+      "mechanicSummary": "Birinchi tekshiruvda Komissarga \"TINCH\" natijasini qaytaradi.",
+      "active": true,
+      "version": 1
+    },
+    {
+      "id": "item_gold_signet",
+      "name": "Oltin Klan Uzugi",
+      "description": "Oila ichidagi nufuzni oshiruvchi antiqa oltin muhr.",
+      "category": "RELIC",
+      "rarity": "Epik",
+      "currency": "diamonds",
+      "price": 120,
+      "diamondRefUzs": 30000,
+      "powerRating": 64,
+      "mechanic": "VOTE_WEIGHT_BONUS",
+      "mechanicSummary": "Kunduzgi ovoz berishda ovozingiz +1 qo‘shimcha og‘irlikka ega.",
+      "active": true,
+      "version": 1
+    },
+    {
+      "id": "item_legend_ledger",
+      "name": "Afsonaviy Qalqon",
+      "description": "Har qanday birinchi tungi suiqasddan kafolatlangan himoya.",
+      "category": "RELIC",
+      "rarity": "Afsonaviy",
+      "currency": "diamonds",
+      "price": 280,
+      "diamondRefUzs": 70000,
+      "powerRating": 85,
+      "mechanic": "NIGHT_SHIELD",
+      "mechanicSummary": "Bir o‘yinda 1 marta tungi hujumdan 100% kafolatlangan himoya.",
+      "active": true,
+      "version": 1
+    },
+    {
+      "id": "item_mythic_signet",
+      "name": "Mifologik Don Muhri",
+      "description": "Eng yuqori martaba va eng kuchli tungi qayta tirilish qobiliyatiga ega buyum.",
+      "category": "RELIC",
+      "rarity": "Mifologik",
+      "currency": "diamonds",
+      "price": 550,
+      "diamondRefUzs": 137500,
+      "powerRating": 100,
+      "mechanic": "REVIVE_TOKEN",
+      "mechanicSummary": "O‘yin davomida bir marta yo‘q qilinishdan avtomatik qayta tirilish (eng yuqori ustunlik).",
+      "imageUrl": "/src/assets/images/item_mythic_crest_1798718341569.jpg",
+      "active": true,
+      "version": 1
+    },
+    {
+      "id": "avatar_don_classic",
+      "name": "Obsidian Don Portreti",
+      "description": "Klassik shlyapa va qora palto kiygan sirli Don qiyofasi.",
+      "category": "AVATAR",
+      "rarity": "Epik",
+      "currency": "diamonds",
+      "price": 90,
+      "diamondRefUzs": 22500,
+      "powerRating": 0,
+      "mechanic": "COSMETIC_ONLY",
+      "mechanicSummary": "Faqat vizual avatar ko‘rinishi.",
+      "imageUrl": "/src/assets/images/avatar_don_portrait_1798718342432.jpg",
+      "active": true,
+      "version": 1
+    },
+    {
+      "id": "frame_antique_gold",
+      "name": "Antiqa Oltin Ramka",
+      "description": "Profil va o‘yin stolidagi ismingiz atrofida nozik oltin hoshiya.",
+      "category": "FRAME",
+      "rarity": "Noyob",
+      "currency": "coins",
+      "price": 900,
+      "powerRating": 0,
+      "mechanic": "COSMETIC_ONLY",
+      "mechanicSummary": "Faqat vizual ramka bezagi.",
+      "active": true,
+      "version": 1
+    },
+    {
+      "id": "theme_mahogany_royale",
+      "name": "Qizil Velvet Stol Mavzusi",
+      "description": "3D Mafia Mansion zalidagi qimmatbaho yog‘och va qizil baxmal uyg‘unligi.",
+      "category": "TABLE_THEME",
+      "rarity": "Afsonaviy",
+      "currency": "diamonds",
+      "price": 190,
+      "diamondRefUzs": 47500,
+      "powerRating": 0,
+      "mechanic": "COSMETIC_ONLY",
+      "mechanicSummary": "Faqat 3D zal bezagi.",
+      "active": true,
+      "version": 1
+    }
+  ],
+  "ledger": [
+    {
+      "id": "led_df7acaddcfe2",
+      "userId": "usr_2558385af10f",
+      "currency": "coins",
+      "amount": 1200,
+      "balanceAfter": 1200,
+      "reason": "Boshlang‘ich Tanga bonusi",
+      "referenceId": "signup",
+      "idempotencyKey": "signup_coins_usr_2558385af10f",
+      "createdAt": "2026-12-31T12:04:03.442Z"
+    },
+    {
+      "id": "led_05a260220231",
+      "userId": "usr_2558385af10f",
+      "currency": "diamonds",
+      "amount": 60,
+      "balanceAfter": 60,
+      "reason": "Boshlang‘ich Olmos bonusi",
+      "referenceId": "signup",
+      "idempotencyKey": "signup_diamonds_usr_2558385af10f",
+      "createdAt": "2026-12-31T12:04:03.442Z"
+    }
+  ],
+  "payments": [],
+  "seasons": [
+    {
+      "id": "season_1",
+      "version": 1,
+      "name": "Mavsum 1: Obsidian Soyasi",
+      "status": "PUBLISHED",
+      "pointsPerTier": 100,
+      "premiumPriceDiamonds": 180,
+      "tiers": [
+        {
+          "tier": 1,
+          "freeReward": {
+            "type": "coins",
+            "amount": 190,
+            "label": "190 Tanga"
+          },
+          "premiumReward": {
+            "type": "coins",
+            "amount": 475,
+            "label": "475 Tanga"
+          }
+        },
+        {
+          "tier": 2,
+          "freeReward": {
+            "type": "coins",
+            "amount": 230,
+            "label": "230 Tanga"
+          },
+          "premiumReward": {
+            "type": "coins",
+            "amount": 550,
+            "label": "550 Tanga"
+          }
+        },
+        {
+          "tier": 3,
+          "freeReward": {
+            "type": "coins",
+            "amount": 270,
+            "label": "270 Tanga"
+          },
+          "premiumReward": {
+            "type": "diamonds",
+            "amount": 60,
+            "label": "60 Olmos"
+          }
+        },
+        {
+          "tier": 4,
+          "freeReward": {
+            "type": "diamonds",
+            "amount": 23,
+            "label": "23 Olmos"
+          },
+          "premiumReward": {
+            "type": "coins",
+            "amount": 700,
+            "label": "700 Tanga"
+          }
+        },
+        {
+          "tier": 5,
+          "freeReward": {
+            "type": "coins",
+            "amount": 350,
+            "label": "350 Tanga"
+          },
+          "premiumReward": {
+            "type": "coins",
+            "amount": 775,
+            "label": "775 Tanga"
+          }
+        },
+        {
+          "tier": 6,
+          "freeReward": {
+            "type": "coins",
+            "amount": 390,
+            "label": "390 Tanga"
+          },
+          "premiumReward": {
+            "type": "diamonds",
+            "amount": 75,
+            "label": "75 Olmos"
+          }
+        },
+        {
+          "tier": 7,
+          "freeReward": {
+            "type": "coins",
+            "amount": 430,
+            "label": "430 Tanga"
+          },
+          "premiumReward": {
+            "type": "coins",
+            "amount": 925,
+            "label": "925 Tanga"
+          }
+        },
+        {
+          "tier": 8,
+          "freeReward": {
+            "type": "diamonds",
+            "amount": 31,
+            "label": "31 Olmos"
+          },
+          "premiumReward": {
+            "type": "coins",
+            "amount": 1000,
+            "label": "1000 Tanga"
+          }
+        },
+        {
+          "tier": 9,
+          "freeReward": {
+            "type": "coins",
+            "amount": 510,
+            "label": "510 Tanga"
+          },
+          "premiumReward": {
+            "type": "diamonds",
+            "amount": 90,
+            "label": "90 Olmos"
+          }
+        },
+        {
+          "tier": 10,
+          "freeReward": {
+            "type": "coins",
+            "amount": 550,
+            "label": "550 Tanga"
+          },
+          "premiumReward": {
+            "type": "coins",
+            "amount": 1150,
+            "label": "1150 Tanga"
+          }
+        },
+        {
+          "tier": 11,
+          "freeReward": {
+            "type": "coins",
+            "amount": 590,
+            "label": "590 Tanga"
+          },
+          "premiumReward": {
+            "type": "coins",
+            "amount": 1225,
+            "label": "1225 Tanga"
+          }
+        },
+        {
+          "tier": 12,
+          "freeReward": {
+            "type": "diamonds",
+            "amount": 39,
+            "label": "39 Olmos"
+          },
+          "premiumReward": {
+            "type": "ITEM",
+            "amount": 1,
+            "itemId": "item_mythic_signet",
+            "label": "Mifologik Don Muhri"
+          }
+        }
+      ],
+      "publishedAt": "2026-12-31T12:04:00.303Z",
+      "updatedAt": "2026-12-31T12:04:00.303Z"
+    }
+  ],
+  "activeSeasonId": "season_1",
+  "missions": [
+    {
+      "id": "m_play_1",
+      "title": "Birinchi uchrashuv",
+      "description": "Istalgan rejimda 1 ta o‘yinni yakunlang.",
+      "target": 1,
+      "rewardPoints": 120,
+      "rewardCoins": 200
+    },
+    {
+      "id": "m_win_1",
+      "title": "Oila g‘alabasi",
+      "description": "Mafiya yoki Tinch aholi jamoasi bilan g‘alaba qozoning.",
+      "target": 1,
+      "rewardPoints": 180,
+      "rewardCoins": 350
+    },
+    {
+      "id": "m_ranked_3",
+      "title": "Ranked sinovi",
+      "description": "Ranked rejimida ishtirok etib, reytingingizni sinang.",
+      "target": 3,
+      "rewardPoints": 300,
+      "rewardCoins": 600
+    }
+  ],
+  "tournaments": [
+    {
+      "id": "trn_grand_council",
+      "name": "Toshkent Grand Council Kubogi",
+      "mode": "RANKED",
+      "status": "OPEN",
+      "maxParticipants": 16,
+      "entryFeeCoins": 250,
+      "prizePoolDiamonds": 2000,
+      "reservedDiamonds": 2000,
+      "payoutCompleted": false,
+      "participantIds": [],
+      "winnerId": null,
+      "startsAt": "2027-01-02T12:04:00.304Z",
+      "createdAt": "2026-12-31T12:04:00.304Z"
+    },
+    {
+      "id": "trn_midnight_classic",
+      "name": "Yarim Tun Klassik Turniri",
+      "mode": "CLASSIC",
+      "status": "OPEN",
+      "maxParticipants": 12,
+      "entryFeeCoins": 100,
+      "prizePoolDiamonds": 800,
+      "reservedDiamonds": 800,
+      "payoutCompleted": false,
+      "participantIds": [],
+      "winnerId": null,
+      "startsAt": "2027-01-05T12:04:00.304Z",
+      "createdAt": "2026-12-31T12:04:00.304Z"
+    }
+  ],
+  "matches": [],
+  "auditLogs": [
+    {
+      "id": "aud_6e50bb8ccbbf",
+      "actorId": "system",
+      "actorLabel": "Tizim",
+      "action": "SYSTEM_INIT",
+      "target": "platform",
+      "details": "Mafia Online v1 sxemasi, Mavsum 1 va turnir zaxiralari ishga tushirildi.",
+      "createdAt": "2026-12-31T12:04:00.304Z"
+    }
+  ],
+  "reports": [],
+  "idempotencyKeys": {},
+  "treasuryReserveDiamonds": 25000,
+  "adminCredentialHash": null,
+  "settings": {
+    "diamondRefUzs": 250,
+    "minPlayersToStart": 4,
+    "maxPlayersPerRoom": 20,
+    "countdownSeconds": 5,
+    "maintenanceMode": false,
+    "allowGuestPreview": true
+  }
+}
